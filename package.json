@@ -17,6 +17,7 @@
   "files": [
     "lib/index.js",
     "lib/client.js",
+    "lib/restart-desktop.mjs",
     "lib/restart-desktop.ps1",
     "lib/detach.mjs",
     "lib/relaunch-web.mjs",
@@ -31,9 +32,6 @@
     "test:client": "node test/client.test.cjs"
   },
   "dsh": {
-    "engines": {
-      "dsh": ">=0.2.0-rc.1"
-    },
     "bundle": {
       "patch": "./cordis.patch.yml"
     },
