@@ -27,10 +27,6 @@
     "CHANGELOG.md",
     "LICENSE"
   ],
-  "scripts": {
-    "test": "node test/host.test.mjs",
-    "test:client": "node test/client.test.cjs"
-  },
   "dsh": {
     "bundle": {
       "patch": "./cordis.patch.yml"
@@ -62,5 +58,9 @@
     "node": ">=20",
     "dsh": ">=0.2.0-rc.1"
   },
-  "license": "MIT"
+  "license": "MIT",
+  "scripts": {
+    "test": "node test/host.test.mjs",
+    "test:client": "node test/client.test.cjs"
+  }
 }
